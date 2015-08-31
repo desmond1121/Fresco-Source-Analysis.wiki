@@ -4,7 +4,7 @@
 
 ##Supplier
 
-继承`Supplier`接口的类，它将一类对象包装起来。当获取对象比较复杂时，可以使用`.get()`获取到需要的对象。接口原型：
+继承`Supplier`接口的类，它将一类对象包装起来。使用`.get()`的时候会根据现有条件提供新对象（如根据Uri构建新的DataSource）。接口原型：
 
     public interface Supplier<T> {
       T get();
