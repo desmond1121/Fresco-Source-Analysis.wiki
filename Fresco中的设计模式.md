@@ -12,7 +12,7 @@
 
 ##Producer&&Consumer
 
-异步信息传递实现的工具。Producer会在内容生产完成后通知注册过的Consumer。Producer原型：
+异步信息传递实现的工具。Producer会在内容生产完成后通知指定Consumer。Producer原型：
 
     public interface Producer<T> {
           /**
